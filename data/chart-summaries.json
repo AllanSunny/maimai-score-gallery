@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-01T17:42:52.742Z",
+  "generatedAt": "2026-10-19T15:52:46.392Z",
   "charts": {
     "song-00493f7d7088-dx-master": {
       "playCount": 3,
@@ -82,12 +82,12 @@
       ]
     },
     "song-04e9d7aeae9e-std-expert": {
-      "playCount": 2,
-      "lastPlayedAt": "2025-12-23T05:04:24.000Z",
+      "playCount": 3,
+      "lastPlayedAt": "2026-10-15T02:26:40.000Z",
       "bestAchievement": {
-        "value": 93.6017,
-        "scoreId": "mGm3siKw-YxFuMQtAyo_xT5TKKRazmbH6aYv7hvSdL8",
-        "playedAt": "2025-12-23T05:04:24.000Z"
+        "value": 97.8513,
+        "scoreId": "1ksBAsrl1pEAOTTp5GY-2K5dfPWFz_DKZzgIKa-xXNM",
+        "playedAt": "2026-10-15T02:26:40.000Z"
       },
       "bestCombo": null,
       "bestSync": {
@@ -97,7 +97,8 @@
       },
       "historyChunks": [
         "2025-11",
-        "2025-12"
+        "2025-12",
+        "2026-10"
       ]
     },
     "song-04e9d7aeae9e-std-re-master": {
@@ -811,22 +812,45 @@
         "2025-12"
       ]
     },
-    "song-1e56a964e6b2-dx-re-master": {
+    "song-1e56a964e6b2-dx-master": {
       "playCount": 1,
-      "lastPlayedAt": "2026-08-20T04:37:27.000Z",
+      "lastPlayedAt": "2026-10-15T02:00:41.000Z",
       "bestAchievement": {
-        "value": 97.7064,
-        "scoreId": "jjSEZLwW-0O3uBdf_j308nQa0jB5VgnBc1oUuytfbM4",
-        "playedAt": "2026-08-20T04:37:27.000Z"
+        "value": 100.574,
+        "scoreId": "qgLd27AXt158q_uKs8wz7mGUS-t3YLtR1B_OQ2ExuHI",
+        "playedAt": "2026-10-15T02:00:41.000Z"
       },
-      "bestCombo": null,
+      "bestCombo": {
+        "status": "FC",
+        "scoreId": "qgLd27AXt158q_uKs8wz7mGUS-t3YLtR1B_OQ2ExuHI",
+        "playedAt": "2026-10-15T02:00:41.000Z"
+      },
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
+    "song-1e56a964e6b2-dx-re-master": {
+      "playCount": 6,
+      "lastPlayedAt": "2026-10-15T01:27:45.000Z",
+      "bestAchievement": {
+        "value": 100.154,
+        "scoreId": "ANDnxi4Z7xRsjxNrhW0MjUbhHwTAgjMLZwixV6OmdEk",
+        "playedAt": "2026-10-15T01:27:45.000Z"
+      },
+      "bestCombo": {
+        "status": "FC",
+        "scoreId": "TEQxJR7YgOTR6iV3apAEUd4G__bxPfB86HHIT7u2oe4",
+        "playedAt": "2026-10-15T01:23:08.000Z"
+      },
       "bestSync": {
         "status": "Sync",
         "scoreId": "jjSEZLwW-0O3uBdf_j308nQa0jB5VgnBc1oUuytfbM4",
         "playedAt": "2026-08-20T04:37:27.000Z"
       },
       "historyChunks": [
-        "2026-08"
+        "2026-08",
+        "2026-10"
       ]
     },
     "song-215555e704fd-dx-master": {
@@ -2798,6 +2822,20 @@
         "2026-01"
       ]
     },
+    "song-5bae92046186-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-15T01:06:51.000Z",
+      "bestAchievement": {
+        "value": 98.0024,
+        "scoreId": "-Iy-HGYFX7G_VfDChiCSRtyLlKdE4GLcTsuPE8Ht7D8",
+        "playedAt": "2026-10-15T01:06:51.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-5c9caad4eb78-dx-master": {
       "playCount": 2,
       "lastPlayedAt": "2026-01-03T23:18:30.000Z",
@@ -3194,6 +3232,24 @@
         "2025-11"
       ]
     },
+    "song-69e7739d4dc0-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-11T01:04:32.000Z",
+      "bestAchievement": {
+        "value": 95.7211,
+        "scoreId": "WTjd-mTk6SDAQI9Eaag9hw6qK94Bawmh3UzBLBTkirA",
+        "playedAt": "2026-10-11T01:04:32.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": {
+        "status": "Sync",
+        "scoreId": "WTjd-mTk6SDAQI9Eaag9hw6qK94Bawmh3UzBLBTkirA",
+        "playedAt": "2026-10-11T01:04:32.000Z"
+      },
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-6be6e1b4aabb-std-expert": {
       "playCount": 1,
       "lastPlayedAt": "2026-01-01T02:55:51.000Z",
@@ -3343,6 +3399,24 @@
         "2025-11"
       ]
     },
+    "song-6f8238077162-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-11T00:45:37.000Z",
+      "bestAchievement": {
+        "value": 99.1614,
+        "scoreId": "ujm4zyA9tK4ZLB0ZQ9ckWDuWP8J3yaOlQzTYB3L6k6Y",
+        "playedAt": "2026-10-11T00:45:37.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": {
+        "status": "Sync",
+        "scoreId": "ujm4zyA9tK4ZLB0ZQ9ckWDuWP8J3yaOlQzTYB3L6k6Y",
+        "playedAt": "2026-10-11T00:45:37.000Z"
+      },
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-71b522a20088-std-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-11-16T05:38:20.000Z",
@@ -3488,6 +3562,20 @@
         "2026-01"
       ]
     },
+    "song-7a986c0863bf-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-15T01:10:12.000Z",
+      "bestAchievement": {
+        "value": 99.0264,
+        "scoreId": "ugwqRWvEfmaD4Fu5DXIAVUomaU4fYUMa23CovCi_DIA",
+        "playedAt": "2026-10-15T01:10:12.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-7ac6cc6209bc-dx-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-12-23T02:35:09.000Z",
@@ -3503,12 +3591,12 @@
       ]
     },
     "song-7b0f372bbf9c-dx-master": {
-      "playCount": 1,
-      "lastPlayedAt": "2026-08-20T03:10:10.000Z",
+      "playCount": 2,
+      "lastPlayedAt": "2026-10-15T03:07:37.000Z",
       "bestAchievement": {
-        "value": 97.7251,
-        "scoreId": "HY75sSk_VIokhzSs1zB2MSEIu8Ij8uSfFM9LZzKhQeQ",
-        "playedAt": "2026-08-20T03:10:10.000Z"
+        "value": 99.4262,
+        "scoreId": "l73bJRL7boKBObvDc6Cnwtte3TlnplU8PmKLf4jwXcc",
+        "playedAt": "2026-10-15T03:07:37.000Z"
       },
       "bestCombo": null,
       "bestSync": {
@@ -3517,7 +3605,8 @@
         "playedAt": "2026-08-20T03:10:10.000Z"
       },
       "historyChunks": [
-        "2026-08"
+        "2026-08",
+        "2026-10"
       ]
     },
     "song-7ba8a31c8012-dx-expert": {
@@ -4153,6 +4242,20 @@
         "2025-11"
       ]
     },
+    "song-906fd0009f4d-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-15T02:44:10.000Z",
+      "bestAchievement": {
+        "value": 97.2639,
+        "scoreId": "uFiHPS-r2g1EuPyblYGMKrGBmwnysBMrd8xiPulaNrQ",
+        "playedAt": "2026-10-15T02:44:10.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-90bd6c6ce50c-dx-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-11-27T16:40:15.000Z",
@@ -4603,6 +4706,24 @@
         "2025-12"
       ]
     },
+    "song-9c3e52a1107d-std-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-15T03:44:32.000Z",
+      "bestAchievement": {
+        "value": 100.6273,
+        "scoreId": "qdX8ncBj38c9aIgrmLfG3mYr1T7oktpm2hxfu5Mj588",
+        "playedAt": "2026-10-15T03:44:32.000Z"
+      },
+      "bestCombo": {
+        "status": "FC",
+        "scoreId": "qdX8ncBj38c9aIgrmLfG3mYr1T7oktpm2hxfu5Mj588",
+        "playedAt": "2026-10-15T03:44:32.000Z"
+      },
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-9c9ebf4e7522-dx-expert": {
       "playCount": 2,
       "lastPlayedAt": "2025-11-26T03:24:32.000Z",
@@ -4793,6 +4914,20 @@
         "2025-11"
       ]
     },
+    "song-a3a5f7eea253-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-12T04:49:13.000Z",
+      "bestAchievement": {
+        "value": 98.3788,
+        "scoreId": "iDkP1WGgIav9sszhKu7AKYe41NEe-SXLLQsinlz8XjM",
+        "playedAt": "2026-10-12T04:49:13.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-a4ad0fb00a09-dx-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-11-26T03:11:30.000Z",
@@ -4900,6 +5035,24 @@
       },
       "historyChunks": [
         "2025-11"
+      ]
+    },
+    "song-a7308b5d17bc-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-10T23:41:07.000Z",
+      "bestAchievement": {
+        "value": 98.0551,
+        "scoreId": "4AamrTEpTWsk71mKDexF7f4RErN4BDCthXlPXHn2xFQ",
+        "playedAt": "2026-10-10T23:41:07.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": {
+        "status": "Sync",
+        "scoreId": "4AamrTEpTWsk71mKDexF7f4RErN4BDCthXlPXHn2xFQ",
+        "playedAt": "2026-10-10T23:41:07.000Z"
+      },
+      "historyChunks": [
+        "2026-10"
       ]
     },
     "song-a7a461d9d280-dx-expert": {
@@ -5355,6 +5508,28 @@
         "2025-12"
       ]
     },
+    "song-bc9a7506d585-dx-master": {
+      "playCount": 5,
+      "lastPlayedAt": "2026-10-12T04:19:09.000Z",
+      "bestAchievement": {
+        "value": 100.3838,
+        "scoreId": "HR25ZQ9tzyU1SrBSYVp-ZBgOgljxNHoHc7REQNM8ngg",
+        "playedAt": "2026-10-12T04:19:09.000Z"
+      },
+      "bestCombo": {
+        "status": "FC",
+        "scoreId": "HR25ZQ9tzyU1SrBSYVp-ZBgOgljxNHoHc7REQNM8ngg",
+        "playedAt": "2026-10-12T04:19:09.000Z"
+      },
+      "bestSync": {
+        "status": "Sync",
+        "scoreId": "bbV5P2dtuCdnr4al2hzPRXJywg9aZTKwPJi0Oldc9j4",
+        "playedAt": "2026-10-11T00:42:11.000Z"
+      },
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-bcdd634d7a4b-std-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-11-20T03:56:06.000Z",
@@ -5697,6 +5872,20 @@
         "2025-11"
       ]
     },
+    "song-c74c6afbfc84-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-15T01:01:45.000Z",
+      "bestAchievement": {
+        "value": 99.8318,
+        "scoreId": "DByu1LdOQNYJaSJPb6HmwKnLl5izUmpK0TaiCEbN-Uc",
+        "playedAt": "2026-10-15T01:01:45.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-c7c48540b093-std-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-11-28T02:01:47.000Z",
@@ -5808,6 +5997,20 @@
       },
       "historyChunks": [
         "2026-01"
+      ]
+    },
+    "song-cb2daac65286-dx-master": {
+      "playCount": 2,
+      "lastPlayedAt": "2026-10-12T05:32:51.000Z",
+      "bestAchievement": {
+        "value": 100.3664,
+        "scoreId": "5qiK2QubBQ8TET2D1OEczn0tz2Ho1zkMHgpEp86UTS8",
+        "playedAt": "2026-10-12T05:32:51.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
       ]
     },
     "song-cb6762dadd83-std-expert": {
@@ -6249,6 +6452,20 @@
       },
       "historyChunks": [
         "2025-11"
+      ]
+    },
+    "song-dc1a2f9d7bd7-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-15T02:47:28.000Z",
+      "bestAchievement": {
+        "value": 97.0342,
+        "scoreId": "Mjjg4fA2E8Dv8RkQL461ZI3E62iyoyOTl-h4Sd_IGFo",
+        "playedAt": "2026-10-15T02:47:28.000Z"
+      },
+      "bestCombo": null,
+      "bestSync": null,
+      "historyChunks": [
+        "2026-10"
       ]
     },
     "song-dca63a8a0a36-dx-expert": {
@@ -6805,21 +7022,22 @@
       ]
     },
     "song-edd2f284a739-dx-expert": {
-      "playCount": 2,
-      "lastPlayedAt": "2026-02-20T22:38:53.000Z",
+      "playCount": 3,
+      "lastPlayedAt": "2026-10-12T03:54:02.000Z",
       "bestAchievement": {
-        "value": 100.7827,
-        "scoreId": "-rTUH6e2X-JFYb5Z2j_GpP_p-0yhrmTGMbFI4v_bGVo",
-        "playedAt": "2026-02-20T22:38:53.000Z"
+        "value": 100.98,
+        "scoreId": "2qjJpHvNBEqjIxkJ-Hl0wC6nTGrLSChlwyjr4c5Ef68",
+        "playedAt": "2026-10-12T03:54:02.000Z"
       },
       "bestCombo": {
-        "status": "FC+",
-        "scoreId": "-rTUH6e2X-JFYb5Z2j_GpP_p-0yhrmTGMbFI4v_bGVo",
-        "playedAt": "2026-02-20T22:38:53.000Z"
+        "status": "AP",
+        "scoreId": "2qjJpHvNBEqjIxkJ-Hl0wC6nTGrLSChlwyjr4c5Ef68",
+        "playedAt": "2026-10-12T03:54:02.000Z"
       },
       "bestSync": null,
       "historyChunks": [
-        "2026-02"
+        "2026-02",
+        "2026-10"
       ]
     },
     "song-edd2f284a739-dx-master": {
@@ -6894,6 +7112,28 @@
         "2025-11"
       ]
     },
+    "song-f273bf242b47-dx-master": {
+      "playCount": 1,
+      "lastPlayedAt": "2026-10-10T23:44:22.000Z",
+      "bestAchievement": {
+        "value": 99.8877,
+        "scoreId": "smUWhxBYEhpvW43VmglYj5-AdqZBXalUP2pPE7vHTUQ",
+        "playedAt": "2026-10-10T23:44:22.000Z"
+      },
+      "bestCombo": {
+        "status": "FC",
+        "scoreId": "smUWhxBYEhpvW43VmglYj5-AdqZBXalUP2pPE7vHTUQ",
+        "playedAt": "2026-10-10T23:44:22.000Z"
+      },
+      "bestSync": {
+        "status": "Sync",
+        "scoreId": "smUWhxBYEhpvW43VmglYj5-AdqZBXalUP2pPE7vHTUQ",
+        "playedAt": "2026-10-10T23:44:22.000Z"
+      },
+      "historyChunks": [
+        "2026-10"
+      ]
+    },
     "song-f2c87b9e487f-dx-expert": {
       "playCount": 1,
       "lastPlayedAt": "2025-11-20T06:01:27.000Z",
@@ -6931,17 +7171,17 @@
       ]
     },
     "song-f3b52d4dee79-dx-expert": {
-      "playCount": 4,
-      "lastPlayedAt": "2025-12-31T23:31:13.000Z",
+      "playCount": 5,
+      "lastPlayedAt": "2026-10-15T02:10:46.000Z",
       "bestAchievement": {
-        "value": 100.6391,
-        "scoreId": "kXmyPvjVGNl3qiCvH93WcqMD1IkZA_bWLeBO4RXEzGU",
-        "playedAt": "2025-12-31T23:31:13.000Z"
+        "value": 100.7747,
+        "scoreId": "emU-10XmbBaA87fQvJoukM9dTRLPmXPhOk87nDUCTr4",
+        "playedAt": "2026-10-15T02:10:46.000Z"
       },
       "bestCombo": {
-        "status": "FC",
-        "scoreId": "qnFAJKb8TvPYPaF-G2QFkpt0_km4R4saRW_EZGJbTb8",
-        "playedAt": "2025-12-21T05:30:16.000Z"
+        "status": "FC+",
+        "scoreId": "emU-10XmbBaA87fQvJoukM9dTRLPmXPhOk87nDUCTr4",
+        "playedAt": "2026-10-15T02:10:46.000Z"
       },
       "bestSync": {
         "status": "Sync",
@@ -6950,7 +7190,8 @@
       },
       "historyChunks": [
         "2025-11",
-        "2025-12"
+        "2025-12",
+        "2026-10"
       ]
     },
     "song-f46e2f4ed830-dx-master": {

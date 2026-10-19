@@ -1,0 +1,1685 @@
+{
+  "period": "2026-10",
+  "scores": [
+    {
+      "playedAt": "2026-10-10T23:41:07.000Z",
+      "songTitle": "Daredevil Glaive",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "14",
+      "achievement": 98.0551,
+      "combo": null,
+      "sync": "Sync",
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 567,
+        "perfect": 326,
+        "great": 80,
+        "good": 24,
+        "miss": 7
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 70,
+          "perfect": 23,
+          "great": 5,
+          "good": 0,
+          "miss": 1
+        },
+        "tap": {
+          "criticalPerfect": 313,
+          "perfect": 280,
+          "great": 69,
+          "good": 22,
+          "miss": 6
+        },
+        "hold": {
+          "criticalPerfect": 39,
+          "perfect": 23,
+          "great": 5,
+          "good": 2,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 67,
+          "perfect": 0,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 78,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 73,
+      "slow": 54,
+      "id": "4AamrTEpTWsk71mKDexF7f4RErN4BDCthXlPXHn2xFQ",
+      "chartId": "song-a7308b5d17bc-dx-master"
+    },
+    {
+      "playedAt": "2026-10-10T23:44:22.000Z",
+      "songTitle": "六兆年と一夜物語",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 99.8877,
+      "combo": "FC",
+      "sync": "Sync",
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 427,
+        "perfect": 242,
+        "great": 30,
+        "good": 5,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 13,
+          "perfect": 8,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 293,
+          "perfect": 227,
+          "great": 29,
+          "good": 5,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 18,
+          "perfect": 7,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 46,
+          "perfect": 0,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 57,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 31,
+      "slow": 12,
+      "id": "smUWhxBYEhpvW43VmglYj5-AdqZBXalUP2pPE7vHTUQ",
+      "chartId": "song-f273bf242b47-dx-master"
+    },
+    {
+      "playedAt": "2026-10-11T00:18:18.000Z",
+      "songTitle": "華の集落、秋のお届け",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 98.5126,
+      "combo": null,
+      "sync": "Sync",
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 570,
+        "perfect": 242,
+        "great": 58,
+        "good": 17,
+        "miss": 3
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 3,
+          "perfect": 8,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 248,
+          "perfect": 214,
+          "great": 51,
+          "good": 16,
+          "miss": 1
+        },
+        "hold": {
+          "criticalPerfect": 10,
+          "perfect": 20,
+          "great": 6,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 66,
+          "perfect": 0,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 243,
+          "perfect": 0,
+          "great": 0,
+          "good": 1,
+          "miss": 2
+        }
+      },
+      "fast": 68,
+      "slow": 15,
+      "id": "qACigYuD9ToiuOMMUjnTSPdttqtlFD1nKM9oZ0Yr4t0",
+      "chartId": "song-bc9a7506d585-dx-master"
+    },
+    {
+      "playedAt": "2026-10-11T00:42:11.000Z",
+      "songTitle": "華の集落、秋のお届け",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 99.2374,
+      "combo": "FC",
+      "sync": "Sync",
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 599,
+        "perfect": 226,
+        "great": 59,
+        "good": 6,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 4,
+          "perfect": 7,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 265,
+          "perfect": 206,
+          "great": 54,
+          "good": 5,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 20,
+          "perfect": 13,
+          "great": 3,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 64,
+          "perfect": 0,
+          "great": 2,
+          "good": 1,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 246,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 56,
+      "slow": 16,
+      "id": "bbV5P2dtuCdnr4al2hzPRXJywg9aZTKwPJi0Oldc9j4",
+      "chartId": "song-bc9a7506d585-dx-master"
+    },
+    {
+      "playedAt": "2026-10-11T00:45:37.000Z",
+      "songTitle": "マツヨイナイトバグ",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 99.1614,
+      "combo": null,
+      "sync": "Sync",
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 685,
+        "perfect": 236,
+        "great": 40,
+        "good": 18,
+        "miss": 3
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 44,
+          "perfect": 43,
+          "great": 2,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 493,
+          "perfect": 189,
+          "great": 32,
+          "good": 15,
+          "miss": 3
+        },
+        "hold": {
+          "criticalPerfect": 16,
+          "perfect": 4,
+          "great": 3,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 109,
+          "perfect": 0,
+          "great": 3,
+          "good": 3,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 23,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 72,
+      "slow": 29,
+      "id": "ujm4zyA9tK4ZLB0ZQ9ckWDuWP8J3yaOlQzTYB3L6k6Y",
+      "chartId": "song-6f8238077162-dx-master"
+    },
+    {
+      "playedAt": "2026-10-11T01:04:32.000Z",
+      "songTitle": "Abstruse Dilemma",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "14",
+      "achievement": 95.7211,
+      "combo": null,
+      "sync": "Sync",
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 559,
+        "perfect": 321,
+        "great": 131,
+        "good": 24,
+        "miss": 13
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 55,
+          "perfect": 21,
+          "great": 10,
+          "good": 4,
+          "miss": 2
+        },
+        "tap": {
+          "criticalPerfect": 280,
+          "perfect": 277,
+          "great": 118,
+          "good": 19,
+          "miss": 10
+        },
+        "hold": {
+          "criticalPerfect": 19,
+          "perfect": 23,
+          "great": 2,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 120,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 1
+        },
+        "touch": {
+          "criticalPerfect": 85,
+          "perfect": 0,
+          "great": 1,
+          "good": 1,
+          "miss": 0
+        }
+      },
+      "fast": 147,
+      "slow": 29,
+      "id": "WTjd-mTk6SDAQI9Eaag9hw6qK94Bawmh3UzBLBTkirA",
+      "chartId": "song-69e7739d4dc0-dx-master"
+    },
+    {
+      "playedAt": "2026-10-12T03:54:02.000Z",
+      "songTitle": "ヒアソビ",
+      "chartType": "DX",
+      "difficulty": "EXPERT",
+      "level": "10",
+      "achievement": 100.98,
+      "combo": "AP",
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 424,
+        "perfect": 95,
+        "great": 0,
+        "good": 0,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 23,
+          "perfect": 2,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 269,
+          "perfect": 63,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 71,
+          "perfect": 30,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 35,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 26,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 2,
+      "slow": 0,
+      "id": "2qjJpHvNBEqjIxkJ-Hl0wC6nTGrLSChlwyjr4c5Ef68",
+      "chartId": "song-edd2f284a739-dx-expert"
+    },
+    {
+      "playedAt": "2026-10-12T04:06:14.000Z",
+      "songTitle": "華の集落、秋のお届け",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 100.1758,
+      "combo": null,
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 658,
+        "perfect": 208,
+        "great": 18,
+        "good": 3,
+        "miss": 3
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 8,
+          "perfect": 3,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 318,
+          "perfect": 190,
+          "great": 18,
+          "good": 3,
+          "miss": 1
+        },
+        "hold": {
+          "criticalPerfect": 22,
+          "perfect": 14,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 67,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 243,
+          "perfect": 1,
+          "great": 0,
+          "good": 0,
+          "miss": 2
+        }
+      },
+      "fast": 12,
+      "slow": 12,
+      "id": "U1WSf5nroi4es2YTqZBYZ5P64NNtRy0qzivZ6Dd9GVk",
+      "chartId": "song-bc9a7506d585-dx-master"
+    },
+    {
+      "playedAt": "2026-10-12T04:16:12.000Z",
+      "songTitle": "華の集落、秋のお届け",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 100.3249,
+      "combo": "FC",
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 637,
+        "perfect": 224,
+        "great": 28,
+        "good": 1,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 9,
+          "perfect": 2,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 291,
+          "perfect": 212,
+          "great": 26,
+          "good": 1,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 25,
+          "perfect": 10,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 66,
+          "perfect": 0,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 246,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 21,
+      "slow": 10,
+      "id": "8cy2MUFaSJ_8ZMelKhlKmVwPI821Lu0ylT7rmDuqIjI",
+      "chartId": "song-bc9a7506d585-dx-master"
+    },
+    {
+      "playedAt": "2026-10-12T04:19:09.000Z",
+      "songTitle": "華の集落、秋のお届け",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 100.3838,
+      "combo": "FC",
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 659,
+        "perfect": 205,
+        "great": 23,
+        "good": 3,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 9,
+          "perfect": 2,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 308,
+          "perfect": 197,
+          "great": 22,
+          "good": 3,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 29,
+          "perfect": 6,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 67,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 246,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 18,
+      "slow": 10,
+      "id": "HR25ZQ9tzyU1SrBSYVp-ZBgOgljxNHoHc7REQNM8ngg",
+      "chartId": "song-bc9a7506d585-dx-master"
+    },
+    {
+      "playedAt": "2026-10-12T04:29:59.000Z",
+      "songTitle": "一か罰",
+      "chartType": "DX",
+      "difficulty": "Re:MASTER",
+      "level": "14",
+      "achievement": 99.6824,
+      "combo": null,
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 615,
+        "perfect": 267,
+        "great": 28,
+        "good": 15,
+        "miss": 3
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 72,
+          "perfect": 35,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 301,
+          "perfect": 198,
+          "great": 23,
+          "good": 14,
+          "miss": 2
+        },
+        "hold": {
+          "criticalPerfect": 60,
+          "perfect": 34,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 107,
+          "perfect": 0,
+          "great": 4,
+          "good": 1,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 75,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 1
+        }
+      },
+      "fast": 60,
+      "slow": 18,
+      "id": "K_nlnh9MboYlVD9g-W7RXgrZ_FZcfpEpIk3RXVfxPTU",
+      "chartId": "song-1e56a964e6b2-dx-re-master"
+    },
+    {
+      "playedAt": "2026-10-12T04:49:13.000Z",
+      "songTitle": "SUPER AMBULANCE",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "14",
+      "achievement": 98.3788,
+      "combo": null,
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 668,
+        "perfect": 280,
+        "great": 53,
+        "good": 18,
+        "miss": 11
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 90,
+          "perfect": 30,
+          "great": 2,
+          "good": 2,
+          "miss": 1
+        },
+        "tap": {
+          "criticalPerfect": 342,
+          "perfect": 217,
+          "great": 47,
+          "good": 13,
+          "miss": 7
+        },
+        "hold": {
+          "criticalPerfect": 36,
+          "perfect": 33,
+          "great": 2,
+          "good": 2,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 110,
+          "perfect": 0,
+          "great": 2,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 90,
+          "perfect": 0,
+          "great": 0,
+          "good": 1,
+          "miss": 3
+        }
+      },
+      "fast": 62,
+      "slow": 39,
+      "id": "iDkP1WGgIav9sszhKu7AKYe41NEe-SXLLQsinlz8XjM",
+      "chartId": "song-a3a5f7eea253-dx-master"
+    },
+    {
+      "playedAt": "2026-10-12T05:29:49.000Z",
+      "songTitle": "病み垢ステロイド",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 100.2913,
+      "combo": null,
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 749,
+        "perfect": 148,
+        "great": 7,
+        "good": 4,
+        "miss": 3
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 29,
+          "perfect": 6,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 332,
+          "perfect": 120,
+          "great": 1,
+          "good": 3,
+          "miss": 2
+        },
+        "hold": {
+          "criticalPerfect": 57,
+          "perfect": 22,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 164,
+          "perfect": 0,
+          "great": 6,
+          "good": 1,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 167,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 1
+        }
+      },
+      "fast": 13,
+      "slow": 4,
+      "id": "iGq3EVo7KqT7rqRKk28qs2ftkZX3sNVavLcDXcj9_rE",
+      "chartId": "song-cb2daac65286-dx-master"
+    },
+    {
+      "playedAt": "2026-10-12T05:32:51.000Z",
+      "songTitle": "病み垢ステロイド",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 100.3664,
+      "combo": null,
+      "sync": null,
+      "rating": 15415,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 751,
+        "perfect": 145,
+        "great": 5,
+        "good": 8,
+        "miss": 2
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 30,
+          "perfect": 5,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 330,
+          "perfect": 116,
+          "great": 3,
+          "good": 7,
+          "miss": 2
+        },
+        "hold": {
+          "criticalPerfect": 55,
+          "perfect": 24,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 168,
+          "perfect": 0,
+          "great": 2,
+          "good": 1,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 168,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 14,
+      "slow": 4,
+      "id": "5qiK2QubBQ8TET2D1OEczn0tz2Ho1zkMHgpEp86UTS8",
+      "chartId": "song-cb2daac65286-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T00:49:55.000Z",
+      "songTitle": "一か罰",
+      "chartType": "DX",
+      "difficulty": "Re:MASTER",
+      "level": "14",
+      "achievement": 99.865,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 592,
+        "perfect": 295,
+        "great": 30,
+        "good": 9,
+        "miss": 2
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 78,
+          "perfect": 28,
+          "great": 1,
+          "good": 1,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 269,
+          "perfect": 234,
+          "great": 27,
+          "good": 7,
+          "miss": 1
+        },
+        "hold": {
+          "criticalPerfect": 61,
+          "perfect": 33,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 109,
+          "perfect": 0,
+          "great": 2,
+          "good": 1,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 75,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 1
+        }
+      },
+      "fast": 53,
+      "slow": 14,
+      "id": "24-V50MW7Zde6lOeECyvIp-jJyZyh6ytl4qLv2OeGkM",
+      "chartId": "song-1e56a964e6b2-dx-re-master"
+    },
+    {
+      "playedAt": "2026-10-15T01:01:45.000Z",
+      "songTitle": "Arty Party",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 99.8318,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 541,
+        "perfect": 231,
+        "great": 34,
+        "good": 7,
+        "miss": 1
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 29,
+          "perfect": 9,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 407,
+          "perfect": 206,
+          "great": 33,
+          "good": 7,
+          "miss": 1
+        },
+        "hold": {
+          "criticalPerfect": 18,
+          "perfect": 16,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 57,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 30,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 40,
+      "slow": 10,
+      "id": "DByu1LdOQNYJaSJPb6HmwKnLl5izUmpK0TaiCEbN-Uc",
+      "chartId": "song-c74c6afbfc84-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T01:06:51.000Z",
+      "songTitle": "First Dance",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 98.0024,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 587,
+        "perfect": 248,
+        "great": 70,
+        "good": 25,
+        "miss": 4
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 17,
+          "perfect": 8,
+          "great": 2,
+          "good": 1,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 338,
+          "perfect": 218,
+          "great": 53,
+          "good": 24,
+          "miss": 4
+        },
+        "hold": {
+          "criticalPerfect": 46,
+          "perfect": 21,
+          "great": 9,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 116,
+          "perfect": 0,
+          "great": 6,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 70,
+          "perfect": 1,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 61,
+      "slow": 42,
+      "id": "-Iy-HGYFX7G_VfDChiCSRtyLlKdE4GLcTsuPE8Ht7D8",
+      "chartId": "song-5bae92046186-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T01:10:12.000Z",
+      "songTitle": "パラマウント☆ショータイム！！",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "14",
+      "achievement": 99.0264,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 35,
+      "judgments": {
+        "criticalPerfect": 660,
+        "perfect": 228,
+        "great": 44,
+        "good": 12,
+        "miss": 2
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 13,
+          "perfect": 10,
+          "great": 4,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 393,
+          "perfect": 191,
+          "great": 32,
+          "good": 12,
+          "miss": 2
+        },
+        "hold": {
+          "criticalPerfect": 73,
+          "perfect": 27,
+          "great": 5,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 75,
+          "perfect": 0,
+          "great": 3,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 106,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 40,
+      "slow": 26,
+      "id": "ugwqRWvEfmaD4Fu5DXIAVUomaU4fYUMa23CovCi_DIA",
+      "chartId": "song-7a986c0863bf-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T01:20:14.000Z",
+      "songTitle": "一か罰",
+      "chartType": "DX",
+      "difficulty": "Re:MASTER",
+      "level": "14",
+      "achievement": 100.0286,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 604,
+        "perfect": 298,
+        "great": 18,
+        "good": 7,
+        "miss": 1
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 76,
+          "perfect": 30,
+          "great": 0,
+          "good": 2,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 281,
+          "perfect": 237,
+          "great": 15,
+          "good": 4,
+          "miss": 1
+        },
+        "hold": {
+          "criticalPerfect": 62,
+          "perfect": 31,
+          "great": 0,
+          "good": 1,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 109,
+          "perfect": 0,
+          "great": 3,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 76,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 37,
+      "slow": 18,
+      "id": "0r6Smf5QXotiIKg20nja1z9onn14PZWHV2KJTIWx7mw",
+      "chartId": "song-1e56a964e6b2-dx-re-master"
+    },
+    {
+      "playedAt": "2026-10-15T01:23:08.000Z",
+      "songTitle": "一か罰",
+      "chartType": "DX",
+      "difficulty": "Re:MASTER",
+      "level": "14",
+      "achievement": 99.9533,
+      "combo": "FC",
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 622,
+        "perfect": 265,
+        "great": 32,
+        "good": 9,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 90,
+          "perfect": 17,
+          "great": 0,
+          "good": 1,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 292,
+          "perfect": 211,
+          "great": 29,
+          "good": 6,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 57,
+          "perfect": 37,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 107,
+          "perfect": 0,
+          "great": 3,
+          "good": 2,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 76,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 46,
+      "slow": 12,
+      "id": "TEQxJR7YgOTR6iV3apAEUd4G__bxPfB86HHIT7u2oe4",
+      "chartId": "song-1e56a964e6b2-dx-re-master"
+    },
+    {
+      "playedAt": "2026-10-15T01:27:45.000Z",
+      "songTitle": "一か罰",
+      "chartType": "DX",
+      "difficulty": "Re:MASTER",
+      "level": "14",
+      "achievement": 100.154,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 654,
+        "perfect": 245,
+        "great": 22,
+        "good": 6,
+        "miss": 1
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 85,
+          "perfect": 21,
+          "great": 1,
+          "good": 1,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 317,
+          "perfect": 195,
+          "great": 20,
+          "good": 5,
+          "miss": 1
+        },
+        "hold": {
+          "criticalPerfect": 65,
+          "perfect": 29,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 111,
+          "perfect": 0,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 76,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 39,
+      "slow": 10,
+      "id": "ANDnxi4Z7xRsjxNrhW0MjUbhHwTAgjMLZwixV6OmdEk",
+      "chartId": "song-1e56a964e6b2-dx-re-master"
+    },
+    {
+      "playedAt": "2026-10-15T02:00:41.000Z",
+      "songTitle": "一か罰",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "12+",
+      "achievement": 100.574,
+      "combo": "FC",
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 476,
+        "perfect": 239,
+        "great": 11,
+        "good": 2,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 25,
+          "perfect": 10,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 299,
+          "perfect": 213,
+          "great": 10,
+          "good": 2,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 34,
+          "perfect": 16,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 62,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 56,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 14,
+      "slow": 9,
+      "id": "qgLd27AXt158q_uKs8wz7mGUS-t3YLtR1B_OQ2ExuHI",
+      "chartId": "song-1e56a964e6b2-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T02:10:46.000Z",
+      "songTitle": "QuiQ",
+      "chartType": "DX",
+      "difficulty": "EXPERT",
+      "level": "12+",
+      "achievement": 100.7747,
+      "combo": "FC+",
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 542,
+        "perfect": 192,
+        "great": 6,
+        "good": 0,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 21,
+          "perfect": 0,
+          "great": 1,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 382,
+          "perfect": 162,
+          "great": 5,
+          "good": 0,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 70,
+          "perfect": 30,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 41,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 28,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 4,
+      "slow": 2,
+      "id": "emU-10XmbBaA87fQvJoukM9dTRLPmXPhOk87nDUCTr4",
+      "chartId": "song-f3b52d4dee79-dx-expert"
+    },
+    {
+      "playedAt": "2026-10-15T02:26:40.000Z",
+      "songTitle": "PANDORA PARADOXXX",
+      "chartType": "STD",
+      "difficulty": "EXPERT",
+      "level": "13+",
+      "achievement": 97.8513,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 449,
+        "perfect": 312,
+        "great": 72,
+        "good": 16,
+        "miss": 6
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 22,
+          "perfect": 23,
+          "great": 4,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 284,
+          "perfect": 254,
+          "great": 57,
+          "good": 12,
+          "miss": 6
+        },
+        "hold": {
+          "criticalPerfect": 32,
+          "perfect": 35,
+          "great": 5,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 111,
+          "perfect": 0,
+          "great": 6,
+          "good": 4,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 0,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 73,
+      "slow": 38,
+      "id": "1ksBAsrl1pEAOTTp5GY-2K5dfPWFz_DKZzgIKa-xXNM",
+      "chartId": "song-04e9d7aeae9e-std-expert"
+    },
+    {
+      "playedAt": "2026-10-15T02:44:10.000Z",
+      "songTitle": "もぺもぺ",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 97.2639,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 420,
+        "perfect": 194,
+        "great": 47,
+        "good": 12,
+        "miss": 3
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 26,
+          "perfect": 34,
+          "great": 5,
+          "good": 1,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 209,
+          "perfect": 86,
+          "great": 8,
+          "good": 0,
+          "miss": 2
+        },
+        "hold": {
+          "criticalPerfect": 110,
+          "perfect": 73,
+          "great": 32,
+          "good": 5,
+          "miss": 1
+        },
+        "slide": {
+          "criticalPerfect": 32,
+          "perfect": 0,
+          "great": 2,
+          "good": 6,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 43,
+          "perfect": 1,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 67,
+      "slow": 26,
+      "id": "uFiHPS-r2g1EuPyblYGMKrGBmwnysBMrd8xiPulaNrQ",
+      "chartId": "song-906fd0009f4d-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T02:47:28.000Z",
+      "songTitle": "CHAOS",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "13+",
+      "achievement": 97.0342,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 532,
+        "perfect": 212,
+        "great": 53,
+        "good": 17,
+        "miss": 9
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 9,
+          "perfect": 13,
+          "great": 6,
+          "good": 1,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 297,
+          "perfect": 171,
+          "great": 40,
+          "good": 16,
+          "miss": 7
+        },
+        "hold": {
+          "criticalPerfect": 70,
+          "perfect": 25,
+          "great": 2,
+          "good": 0,
+          "miss": 1
+        },
+        "slide": {
+          "criticalPerfect": 54,
+          "perfect": 0,
+          "great": 5,
+          "good": 0,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 102,
+          "perfect": 3,
+          "great": 0,
+          "good": 0,
+          "miss": 1
+        }
+      },
+      "fast": 50,
+      "slow": 33,
+      "id": "Mjjg4fA2E8Dv8RkQL461ZI3E62iyoyOTl-h4Sd_IGFo",
+      "chartId": "song-dc1a2f9d7bd7-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T03:07:37.000Z",
+      "songTitle": "ソテリア",
+      "chartType": "DX",
+      "difficulty": "MASTER",
+      "level": "14",
+      "achievement": 99.4262,
+      "combo": null,
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 584,
+        "perfect": 256,
+        "great": 33,
+        "good": 12,
+        "miss": 5
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 58,
+          "perfect": 24,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 314,
+          "perfect": 218,
+          "great": 25,
+          "good": 8,
+          "miss": 4
+        },
+        "hold": {
+          "criticalPerfect": 28,
+          "perfect": 11,
+          "great": 4,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 129,
+          "perfect": 0,
+          "great": 3,
+          "good": 3,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 55,
+          "perfect": 3,
+          "great": 1,
+          "good": 1,
+          "miss": 1
+        }
+      },
+      "fast": 38,
+      "slow": 31,
+      "id": "l73bJRL7boKBObvDc6Cnwtte3TlnplU8PmKLf4jwXcc",
+      "chartId": "song-7b0f372bbf9c-dx-master"
+    },
+    {
+      "playedAt": "2026-10-15T03:44:32.000Z",
+      "songTitle": "シャルル",
+      "chartType": "STD",
+      "difficulty": "MASTER",
+      "level": "12+",
+      "achievement": 100.6273,
+      "combo": "FC",
+      "sync": null,
+      "rating": 15417,
+      "ratingChange": 0,
+      "judgments": {
+        "criticalPerfect": 396,
+        "perfect": 188,
+        "great": 3,
+        "good": 2,
+        "miss": 0
+      },
+      "judgmentsByType": {
+        "break": {
+          "criticalPerfect": 25,
+          "perfect": 14,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "tap": {
+          "criticalPerfect": 273,
+          "perfect": 168,
+          "great": 3,
+          "good": 1,
+          "miss": 0
+        },
+        "hold": {
+          "criticalPerfect": 30,
+          "perfect": 6,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        },
+        "slide": {
+          "criticalPerfect": 68,
+          "perfect": 0,
+          "great": 0,
+          "good": 1,
+          "miss": 0
+        },
+        "touch": {
+          "criticalPerfect": 0,
+          "perfect": 0,
+          "great": 0,
+          "good": 0,
+          "miss": 0
+        }
+      },
+      "fast": 11,
+      "slow": 8,
+      "id": "qdX8ncBj38c9aIgrmLfG3mYr1T7oktpm2hxfu5Mj588",
+      "chartId": "song-9c3e52a1107d-std-master"
+    }
+  ]
+}
