@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-19T15:52:22.055Z",
+  "generatedAt": "2026-12-07T22:13:22.949Z",
   "songs": [
     {
       "id": "song-550d332f837c",
@@ -114,6 +114,59 @@
       }
     },
     {
+      "id": "song-c37e2167c8b5",
+      "titles": {
+        "canonical": "3rd Avenue",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "Sound Souler",
+      "genre": "ゲーム＆バラエティ",
+      "introducedIn": {
+        "code": "26507",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-c37e2167c8b5-f51ef5995628.png",
+      "versions": [
+        {
+          "id": "song-c37e2167c8b5-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-c37e2167c8b5-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-c37e2167c8b5-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-c37e2167c8b5-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "11",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-c37e2167c8b5-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-799a9c7a154c",
       "titles": {
         "canonical": "7 Wonders",
@@ -218,6 +271,59 @@
         "code": "22501",
         "name": "UNiVERSE PLUS"
       }
+    },
+    {
+      "id": "song-2f50ec1dc69b",
+      "titles": {
+        "canonical": "Absolute Queen",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "Laur",
+      "genre": "東方Project",
+      "introducedIn": {
+        "code": "26509",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-2f50ec1dc69b-8f004090302e.png",
+      "versions": [
+        {
+          "id": "song-2f50ec1dc69b-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-2f50ec1dc69b-dx-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-2f50ec1dc69b-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "8",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-2f50ec1dc69b-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-2f50ec1dc69b-dx-master",
+              "difficulty": "MASTER",
+              "level": "14",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-69e7739d4dc0",
@@ -591,6 +697,59 @@
       ]
     },
     {
+      "id": "song-224f8d9075ad",
+      "titles": {
+        "canonical": "ATLAS RUSH",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "kanone",
+      "genre": "maimai",
+      "introducedIn": {
+        "code": "25503",
+        "name": "PRiSM PLUS"
+      },
+      "jacketKey": "jackets/song-224f8d9075ad-4e0ed99fd797.png",
+      "versions": [
+        {
+          "id": "song-224f8d9075ad-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-224f8d9075ad-dx-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-224f8d9075ad-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-224f8d9075ad-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-224f8d9075ad-dx-master",
+              "difficulty": "MASTER",
+              "level": "14+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-be125cab7681",
       "titles": {
         "canonical": "B.B.K.K.B.K.K.",
@@ -920,6 +1079,59 @@
         "code": "10000",
         "name": "maimai"
       }
+    },
+    {
+      "id": "song-aa4d5db0e054",
+      "titles": {
+        "canonical": "Beat Opera op.1",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "bermei.inazawa",
+      "genre": "maimai",
+      "introducedIn": {
+        "code": "23012",
+        "name": "FESTiVAL"
+      },
+      "jacketKey": "jackets/song-aa4d5db0e054-da019cf5e1e7.png",
+      "versions": [
+        {
+          "id": "song-aa4d5db0e054-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-aa4d5db0e054-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-aa4d5db0e054-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-aa4d5db0e054-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-aa4d5db0e054-dx-master",
+              "difficulty": "MASTER",
+              "level": "14",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-1e31758513df",
@@ -2770,6 +2982,59 @@
       }
     },
     {
+      "id": "song-650f865c4428",
+      "titles": {
+        "canonical": "GEOMETRIC DANCE",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "山本真央樹",
+      "genre": "オンゲキ＆CHUNITHM",
+      "introducedIn": {
+        "code": "24000",
+        "name": "BUDDiES"
+      },
+      "jacketKey": "jackets/song-650f865c4428-6f63754a21dc.png",
+      "versions": [
+        {
+          "id": "song-650f865c4428-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-650f865c4428-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-650f865c4428-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-650f865c4428-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-650f865c4428-dx-master",
+              "difficulty": "MASTER",
+              "level": "14",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-0f7bea3dcbe6",
       "titles": {
         "canonical": "GIGANTØMAKHIA",
@@ -2980,6 +3245,59 @@
         "code": "19910",
         "name": "FiNALE"
       }
+    },
+    {
+      "id": "song-3b67dc5f9e7e",
+      "titles": {
+        "canonical": "GRÄNDIR",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "Rigel Theatre feat. ミーウェル",
+      "genre": "maimai",
+      "introducedIn": {
+        "code": "20512",
+        "name": "maimai でらっくす PLUS"
+      },
+      "jacketKey": "jackets/song-3b67dc5f9e7e-dc1eeaf57152.png",
+      "versions": [
+        {
+          "id": "song-3b67dc5f9e7e-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-3b67dc5f9e7e-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3b67dc5f9e7e-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3b67dc5f9e7e-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "11",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3b67dc5f9e7e-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-2ffef18fba7f",
@@ -3281,6 +3599,59 @@
         "code": "24506",
         "name": "BUDDiES PLUS"
       }
+    },
+    {
+      "id": "song-1b57161fdb13",
+      "titles": {
+        "canonical": "Intergalactic Bound",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "Yunosuke / CircusP",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26507",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-1b57161fdb13-cbca39b36bc2.png",
+      "versions": [
+        {
+          "id": "song-1b57161fdb13-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-1b57161fdb13-dx-basic",
+              "difficulty": "BASIC",
+              "level": "2",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-1b57161fdb13-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-1b57161fdb13-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-1b57161fdb13-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-a4ad0fb00a09",
@@ -3870,6 +4241,59 @@
         "code": "25511",
         "name": "PRiSM PLUS"
       }
+    },
+    {
+      "id": "song-8799bcaf7abe",
+      "titles": {
+        "canonical": "Luminaria",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "Lime",
+      "genre": "ゲーム＆バラエティ",
+      "introducedIn": {
+        "code": "23001",
+        "name": "FESTiVAL"
+      },
+      "jacketKey": "jackets/song-8799bcaf7abe-b9ba9db8da7e.png",
+      "versions": [
+        {
+          "id": "song-8799bcaf7abe-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-8799bcaf7abe-dx-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-8799bcaf7abe-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-8799bcaf7abe-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-8799bcaf7abe-dx-master",
+              "difficulty": "MASTER",
+              "level": "14",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-7f337c54121d",
@@ -5202,6 +5626,59 @@
       }
     },
     {
+      "id": "song-542c119e807b",
+      "titles": {
+        "canonical": "ozma",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "TJ.hangneil",
+      "genre": "ゲーム＆バラエティ",
+      "introducedIn": {
+        "code": "24008",
+        "name": "BUDDiES"
+      },
+      "jacketKey": "jackets/song-542c119e807b-d7fe3d6ceb48.png",
+      "versions": [
+        {
+          "id": "song-542c119e807b-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-542c119e807b-dx-basic",
+              "difficulty": "BASIC",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-542c119e807b-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "8+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-542c119e807b-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-542c119e807b-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-04e9d7aeae9e",
       "titles": {
         "canonical": "PANDORA PARADOXXX",
@@ -6229,6 +6706,59 @@
       ]
     },
     {
+      "id": "song-e8d6e35e2a6e",
+      "titles": {
+        "canonical": "Snow Colored Score",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "イロドリミドリ「CHUNITHM」",
+      "genre": "オンゲキ＆CHUNITHM",
+      "introducedIn": {
+        "code": "23506",
+        "name": "FESTiVAL PLUS"
+      },
+      "jacketKey": "jackets/song-e8d6e35e2a6e-436f2d51fec0.png",
+      "versions": [
+        {
+          "id": "song-e8d6e35e2a6e-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-e8d6e35e2a6e-dx-basic",
+              "difficulty": "BASIC",
+              "level": "2",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-e8d6e35e2a6e-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-e8d6e35e2a6e-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "9+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-e8d6e35e2a6e-dx-master",
+              "difficulty": "MASTER",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-7ac6cc6209bc",
       "titles": {
         "canonical": "sølips",
@@ -6400,6 +6930,59 @@
         "code": "20002",
         "name": "maimai でらっくす"
       }
+    },
+    {
+      "id": "song-09828ee479a4",
+      "titles": {
+        "canonical": "Straight into the lights",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "Cosmograph",
+      "genre": "maimai",
+      "introducedIn": {
+        "code": "24013",
+        "name": "BUDDiES"
+      },
+      "jacketKey": "jackets/song-09828ee479a4-b80cb44393ff.png",
+      "versions": [
+        {
+          "id": "song-09828ee479a4-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-09828ee479a4-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-09828ee479a4-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "8",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-09828ee479a4-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-09828ee479a4-dx-master",
+              "difficulty": "MASTER",
+              "level": "14+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-4728d0b5c56d",
@@ -7432,6 +8015,66 @@
       }
     },
     {
+      "id": "song-7b25f48e78d7",
+      "titles": {
+        "canonical": "Virtual to LIVE",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "にじさんじ",
+      "genre": "POPS＆アニメ",
+      "introducedIn": {
+        "code": "21007",
+        "name": "Splash"
+      },
+      "jacketKey": "jackets/song-7b25f48e78d7-e5d67e6ef6a6.png",
+      "versions": [
+        {
+          "id": "song-7b25f48e78d7-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-7b25f48e78d7-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7b25f48e78d7-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7b25f48e78d7-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "8+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7b25f48e78d7-dx-master",
+              "difficulty": "MASTER",
+              "level": "12",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7b25f48e78d7-dx-re-master",
+              "difficulty": "Re:MASTER",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-2739c333bc92",
       "titles": {
         "canonical": "WARNING×WARNING×WARNING",
@@ -7619,6 +8262,59 @@
               "level": "14+",
               "chartConstant": 14.9,
               "charter": "7sRef -DOVE-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-7335621e552b",
+      "titles": {
+        "canonical": "Worlders",
+        "kana": [],
+        "romaji": [],
+        "english": [],
+        "aliases": []
+      },
+      "artist": "じん / バーチャル・シンガー、Leo/need、MORE MORE JUMP！、Vivid BAD SQUAD、ワンダーランズ×ショウタイム、25時、ナイトコードで。「劇場版プロジェクトセカイ　壊れたセカイと歌えないミク」",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26003",
+        "name": "CiRCLE"
+      },
+      "jacketKey": "jackets/song-7335621e552b-2a29d90c1734.png",
+      "versions": [
+        {
+          "id": "song-7335621e552b-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-7335621e552b-dx-basic",
+              "difficulty": "BASIC",
+              "level": "2",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7335621e552b-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7335621e552b-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "9+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-7335621e552b-dx-master",
+              "difficulty": "MASTER",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
             }
           ]
         }
@@ -8438,6 +9134,65 @@
         "code": "25014",
         "name": "PRiSM"
       }
+    },
+    {
+      "id": "song-51e9810064fc",
+      "titles": {
+        "canonical": "イレギュラーマン",
+        "kana": [
+          "いれぎゅらあ まん"
+        ],
+        "romaji": [
+          "iregyuraa man"
+        ],
+        "english": [
+          "irregular man"
+        ],
+        "aliases": []
+      },
+      "artist": "マサラダ",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26511",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-51e9810064fc-72dd4516bb45.png",
+      "versions": [
+        {
+          "id": "song-51e9810064fc-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-51e9810064fc-dx-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-51e9810064fc-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-51e9810064fc-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "11",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-51e9810064fc-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-37a85d52844c",
@@ -9346,6 +10101,99 @@
       }
     },
     {
+      "id": "song-9a441b35988c",
+      "titles": {
+        "canonical": "オトヒメモリー☆ウタゲーション",
+        "kana": [
+          "おとひめもりい うたげえしょん"
+        ],
+        "romaji": [
+          "otohimemorii utageeshon"
+        ],
+        "english": [
+          "dragon princess memory ☆ celebration"
+        ],
+        "aliases": []
+      },
+      "artist": "Junky feat. 乙姫(CV:浅川悠)",
+      "genre": "maimai",
+      "introducedIn": {
+        "code": "18501",
+        "name": "MURASAKi PLUS"
+      },
+      "jacketKey": "jackets/song-9a441b35988c-4f6a4c87ea5c.png",
+      "versions": [
+        {
+          "id": "song-9a441b35988c-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-9a441b35988c-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-9a441b35988c-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-9a441b35988c-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-9a441b35988c-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        },
+        {
+          "id": "song-9a441b35988c-std",
+          "chartType": "STD",
+          "charts": [
+            {
+              "id": "song-9a441b35988c-std-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-9a441b35988c-std-advanced",
+              "difficulty": "ADVANCED",
+              "level": "8",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-9a441b35988c-std-expert",
+              "difficulty": "EXPERT",
+              "level": "11+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-9a441b35988c-std-master",
+              "difficulty": "MASTER",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-c30dfd1b462b",
       "titles": {
         "canonical": "お呪い",
@@ -9403,6 +10251,65 @@
         "code": "25516",
         "name": "PRiSM PLUS"
       }
+    },
+    {
+      "id": "song-3601a78e68db",
+      "titles": {
+        "canonical": "お返事まだカナ？おじさん構文！",
+        "kana": [
+          "おへんじ まだ かな おじさん こうぶん"
+        ],
+        "romaji": [
+          "ohenji mada kana ojisan koubun"
+        ],
+        "english": [
+          "no reply yet? old man texting!"
+        ],
+        "aliases": []
+      },
+      "artist": "吉本おじさん",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26502",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-3601a78e68db-7bca60336c92.png",
+      "versions": [
+        {
+          "id": "song-3601a78e68db-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-3601a78e68db-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3601a78e68db-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3601a78e68db-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "11",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3601a78e68db-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-1b7dee6afd62",
@@ -10266,6 +11173,65 @@
       ]
     },
     {
+      "id": "song-46a683b693d8",
+      "titles": {
+        "canonical": "シスターに懺悔を",
+        "kana": [
+          "しすたあ に ざんげ を"
+        ],
+        "romaji": [
+          "shisutaa ni zange wo"
+        ],
+        "english": [
+          "confess to the sister"
+        ],
+        "aliases": []
+      },
+      "artist": "廃原メモリ",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26511",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-46a683b693d8-6ff46434815e.png",
+      "versions": [
+        {
+          "id": "song-46a683b693d8-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-46a683b693d8-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-46a683b693d8-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-46a683b693d8-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-46a683b693d8-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-9c3e52a1107d",
       "titles": {
         "canonical": "シャルル",
@@ -10713,6 +11679,124 @@
       }
     },
     {
+      "id": "song-3e7ca97dd222",
+      "titles": {
+        "canonical": "セカイ",
+        "kana": [
+          "せかい"
+        ],
+        "romaji": [
+          "sekai"
+        ],
+        "english": [
+          "world"
+        ],
+        "aliases": []
+      },
+      "artist": "DECO*27 × 堀江晶太(kemu) / 初音ミク、星乃一歌、天馬司、宵崎奏「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "23002",
+        "name": "FESTiVAL"
+      },
+      "jacketKey": "jackets/song-3e7ca97dd222-536c6f56c9a6.png",
+      "versions": [
+        {
+          "id": "song-3e7ca97dd222-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-3e7ca97dd222-dx-basic",
+              "difficulty": "BASIC",
+              "level": "2",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3e7ca97dd222-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3e7ca97dd222-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3e7ca97dd222-dx-master",
+              "difficulty": "MASTER",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-dd35e24444ca",
+      "titles": {
+        "canonical": "ゼロトーキング",
+        "kana": [
+          "ぜろ とおきんぐ"
+        ],
+        "romaji": [
+          "zero tookingu"
+        ],
+        "english": [
+          "zero talking"
+        ],
+        "aliases": []
+      },
+      "artist": "はるまきごはん",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "25508",
+        "name": "PRiSM PLUS"
+      },
+      "jacketKey": "jackets/song-dd35e24444ca-f9a66aea6572.png",
+      "versions": [
+        {
+          "id": "song-dd35e24444ca-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-dd35e24444ca-dx-basic",
+              "difficulty": "BASIC",
+              "level": "2",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-dd35e24444ca-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-dd35e24444ca-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "9+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-dd35e24444ca-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-7b0f372bbf9c",
       "titles": {
         "canonical": "ソテリア",
@@ -11054,6 +12138,65 @@
         "code": "18017",
         "name": "MURASAKi"
       }
+    },
+    {
+      "id": "song-d2453ec8a379",
+      "titles": {
+        "canonical": "ちっちゃな私",
+        "kana": [
+          "ちっちゃな わたし"
+        ],
+        "romaji": [
+          "chitchana watashi"
+        ],
+        "english": [
+          "little me"
+        ],
+        "aliases": []
+      },
+      "artist": "マサラダ",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26511",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-d2453ec8a379-648d9f51cdf6.png",
+      "versions": [
+        {
+          "id": "song-d2453ec8a379-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-d2453ec8a379-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-d2453ec8a379-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-d2453ec8a379-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "9+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-d2453ec8a379-dx-master",
+              "difficulty": "MASTER",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-3a859319aa19",
@@ -11518,6 +12661,65 @@
         "code": "22000",
         "name": "UNiVERSE"
       }
+    },
+    {
+      "id": "song-475619ff2959",
+      "titles": {
+        "canonical": "テレパシ",
+        "kana": [
+          "てれぱし"
+        ],
+        "romaji": [
+          "terepashi"
+        ],
+        "english": [
+          "telepathy"
+        ],
+        "aliases": []
+      },
+      "artist": "DECO*27",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26500",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-475619ff2959-f946f654214d.png",
+      "versions": [
+        {
+          "id": "song-475619ff2959-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-475619ff2959-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-475619ff2959-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-475619ff2959-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-475619ff2959-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-5d05418c5b12",
@@ -12263,6 +13465,65 @@
       }
     },
     {
+      "id": "song-0d8c56aabb63",
+      "titles": {
+        "canonical": "はじまりの未来",
+        "kana": [
+          "はじまり の みらい"
+        ],
+        "romaji": [
+          "hajimari no mirai"
+        ],
+        "english": [
+          "the future of beginnings"
+        ],
+        "aliases": []
+      },
+      "artist": "40mP × sasakure.UK / 初音ミク「劇場版プロジェクトセカイ　壊れたセカイと歌えないミク」",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "26003",
+        "name": "CiRCLE"
+      },
+      "jacketKey": "jackets/song-0d8c56aabb63-ed4ab0d2936d.png",
+      "versions": [
+        {
+          "id": "song-0d8c56aabb63-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-0d8c56aabb63-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-0d8c56aabb63-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-0d8c56aabb63-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-0d8c56aabb63-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-7a986c0863bf",
       "titles": {
         "canonical": "パラマウント☆ショータイム！！",
@@ -12690,6 +13951,65 @@
       }
     },
     {
+      "id": "song-01d739870365",
+      "titles": {
+        "canonical": "㋰責任集合体",
+        "kana": [
+          "むせきにん しゅうごうたい"
+        ],
+        "romaji": [
+          "musekinin shuugoutai"
+        ],
+        "english": [
+          "irresponsible collective"
+        ],
+        "aliases": []
+      },
+      "artist": "マサラダ",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "25510",
+        "name": "PRiSM PLUS"
+      },
+      "jacketKey": "jackets/song-01d739870365-da9038b20e1c.png",
+      "versions": [
+        {
+          "id": "song-01d739870365-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-01d739870365-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-01d739870365-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-01d739870365-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "9+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-01d739870365-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-08f22014494d",
       "titles": {
         "canonical": "メズマライザー",
@@ -12985,6 +14305,65 @@
               "level": "13",
               "chartConstant": 13.1,
               "charter": "鳩ホルダー"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-0bd587f2dc5c",
+      "titles": {
+        "canonical": "モエチャッカファイア",
+        "kana": [
+          "もえちゃっか ふぁいあ"
+        ],
+        "romaji": [
+          "moechakka fuaia"
+        ],
+        "english": [
+          "moechakka fire"
+        ],
+        "aliases": []
+      },
+      "artist": "弌誠「ゲーム『ゼンレスゾーンゼロ』エレン・ジョー 同人イメージソング」",
+      "genre": "POPS＆アニメ",
+      "introducedIn": {
+        "code": "25501",
+        "name": "PRiSM PLUS"
+      },
+      "jacketKey": "jackets/song-0bd587f2dc5c-612b995108bb.png",
+      "versions": [
+        {
+          "id": "song-0bd587f2dc5c-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-0bd587f2dc5c-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-0bd587f2dc5c-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "6",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-0bd587f2dc5c-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-0bd587f2dc5c-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
             }
           ]
         }
@@ -13380,6 +14759,65 @@
         "code": "25002",
         "name": "PRiSM"
       }
+    },
+    {
+      "id": "song-33f08785965e",
+      "titles": {
+        "canonical": "ライアーダンサー",
+        "kana": [
+          "らいああ だんさあ"
+        ],
+        "romaji": [
+          "raiaa dansaa"
+        ],
+        "english": [
+          "liar dancer"
+        ],
+        "aliases": []
+      },
+      "artist": "マサラダ",
+      "genre": "niconico＆ボーカロイド",
+      "introducedIn": {
+        "code": "24505",
+        "name": "BUDDiES PLUS"
+      },
+      "jacketKey": "jackets/song-33f08785965e-2d75e0db7644.png",
+      "versions": [
+        {
+          "id": "song-33f08785965e-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-33f08785965e-dx-basic",
+              "difficulty": "BASIC",
+              "level": "3",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-33f08785965e-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-33f08785965e-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-33f08785965e-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-0cedd756d872",
@@ -16076,6 +17514,65 @@
       ]
     },
     {
+      "id": "song-3f4aafd8fdb9",
+      "titles": {
+        "canonical": "有頂天ドリーマーズ",
+        "kana": [
+          "うちょうてん どりいまあず"
+        ],
+        "romaji": [
+          "uchouten doriimaazu"
+        ],
+        "english": [
+          "ecstatic dreamers"
+        ],
+        "aliases": []
+      },
+      "artist": "森羅万象",
+      "genre": "東方Project",
+      "introducedIn": {
+        "code": "26000",
+        "name": "CiRCLE"
+      },
+      "jacketKey": "jackets/song-3f4aafd8fdb9-e36edaae2351.png",
+      "versions": [
+        {
+          "id": "song-3f4aafd8fdb9-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-3f4aafd8fdb9-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3f4aafd8fdb9-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3f4aafd8fdb9-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-3f4aafd8fdb9-dx-master",
+              "difficulty": "MASTER",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-a0369e1684d5",
       "titles": {
         "canonical": "概して過誤",
@@ -16133,6 +17630,183 @@
         "code": "25505",
         "name": "PRiSM PLUS"
       }
+    },
+    {
+      "id": "song-33e46482224b",
+      "titles": {
+        "canonical": "氷滅の135小節",
+        "kana": [
+          "ひょうめつ の ひゃくさんじゅうご しょうせつ"
+        ],
+        "romaji": [
+          "hyoumetsu no hyakusanjuugo shousetsu"
+        ],
+        "english": [
+          "135 measures of ice annihilation"
+        ],
+        "aliases": []
+      },
+      "artist": "大国奏音",
+      "genre": "maimai",
+      "introducedIn": {
+        "code": "25003",
+        "name": "PRiSM"
+      },
+      "jacketKey": "jackets/song-33e46482224b-46c1d139584c.png",
+      "versions": [
+        {
+          "id": "song-33e46482224b-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-33e46482224b-dx-basic",
+              "difficulty": "BASIC",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-33e46482224b-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "9+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-33e46482224b-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "13",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-33e46482224b-dx-master",
+              "difficulty": "MASTER",
+              "level": "14+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-ec90a58b0001",
+      "titles": {
+        "canonical": "浮世絵横丁",
+        "kana": [
+          "うきよえ よこちょう"
+        ],
+        "romaji": [
+          "ukiyoe yokochou"
+        ],
+        "english": [
+          "ukiyo-e alley"
+        ],
+        "aliases": []
+      },
+      "artist": "魔界都市ニイガタ（黄泉路テヂーモ×dawn-system×かゆき）",
+      "genre": "ゲーム＆バラエティ",
+      "introducedIn": {
+        "code": "26500",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-ec90a58b0001-6e15e5b7965d.png",
+      "versions": [
+        {
+          "id": "song-ec90a58b0001-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-ec90a58b0001-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-ec90a58b0001-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-ec90a58b0001-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "11",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-ec90a58b0001-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-6b8e0204a212",
+      "titles": {
+        "canonical": "無敵We are one!!",
+        "kana": [
+          "むてき うぃ ああ わん"
+        ],
+        "romaji": [
+          "muteki ui aa wan"
+        ],
+        "english": [
+          "invincible we are one!!"
+        ],
+        "aliases": []
+      },
+      "artist": "イロドリミドリ「CHUNITHM」",
+      "genre": "オンゲキ＆CHUNITHM",
+      "introducedIn": {
+        "code": "17000",
+        "name": "PiNK PLUS"
+      },
+      "jacketKey": "jackets/song-6b8e0204a212-90a0c8341a53.png",
+      "versions": [
+        {
+          "id": "song-6b8e0204a212-std",
+          "chartType": "STD",
+          "charts": [
+            {
+              "id": "song-6b8e0204a212-std-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-6b8e0204a212-std-advanced",
+              "difficulty": "ADVANCED",
+              "level": "9",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-6b8e0204a212-std-expert",
+              "difficulty": "EXPERT",
+              "level": "10",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-6b8e0204a212-std-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-de8bb67fb249",
@@ -16558,6 +18232,65 @@
         "code": "23500",
         "name": "FESTiVAL PLUS"
       }
+    },
+    {
+      "id": "song-26bb3a8ce6a0",
+      "titles": {
+        "canonical": "私たちは、花になる",
+        "kana": [
+          "わたしたち は はな に なる"
+        ],
+        "romaji": [
+          "watashitachi ha hana ni naru"
+        ],
+        "english": [
+          "we become flowers"
+        ],
+        "aliases": []
+      },
+      "artist": "イロドリミドリ｜HaNaMiNa｜S.S.L.",
+      "genre": "オンゲキ＆CHUNITHM",
+      "introducedIn": {
+        "code": "26510",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-26bb3a8ce6a0-ed73af2e1785.png",
+      "versions": [
+        {
+          "id": "song-26bb3a8ce6a0-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-26bb3a8ce6a0-dx-basic",
+              "difficulty": "BASIC",
+              "level": "2",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-26bb3a8ce6a0-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-26bb3a8ce6a0-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-26bb3a8ce6a0-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-7e49fc53556f",
@@ -17134,6 +18867,65 @@
       }
     },
     {
+      "id": "song-41f82a839266",
+      "titles": {
+        "canonical": "色彩過剰のダイアリーミュージック",
+        "kana": [
+          "しきさい かじょう の だいありい みゅうじっく"
+        ],
+        "romaji": [
+          "shikisai kajou no daiarii myuujikku"
+        ],
+        "english": [
+          "overly colorful diary music"
+        ],
+        "aliases": []
+      },
+      "artist": "イロドリミドリ",
+      "genre": "オンゲキ＆CHUNITHM",
+      "introducedIn": {
+        "code": "26510",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-41f82a839266-3636f7842d4b.png",
+      "versions": [
+        {
+          "id": "song-41f82a839266-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-41f82a839266-dx-basic",
+              "difficulty": "BASIC",
+              "level": "5",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-41f82a839266-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "8",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-41f82a839266-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "12+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-41f82a839266-dx-master",
+              "difficulty": "MASTER",
+              "level": "14",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-c0b92a10414e",
       "titles": {
         "canonical": "花となれ",
@@ -17470,6 +19262,65 @@
       }
     },
     {
+      "id": "song-1aaf5ee68dbf",
+      "titles": {
+        "canonical": "超ナイト・オブ・ナイツ",
+        "kana": [
+          "ちょう ないと おぶ ないつ"
+        ],
+        "romaji": [
+          "chou naito obu naitsu"
+        ],
+        "english": [
+          "super night of nights"
+        ],
+        "aliases": []
+      },
+      "artist": "ビートまりお×まろん",
+      "genre": "東方Project",
+      "introducedIn": {
+        "code": "26500",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-1aaf5ee68dbf-4bb36d3a09c3.png",
+      "versions": [
+        {
+          "id": "song-1aaf5ee68dbf-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-1aaf5ee68dbf-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-1aaf5ee68dbf-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-1aaf5ee68dbf-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "11+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-1aaf5ee68dbf-dx-master",
+              "difficulty": "MASTER",
+              "level": "14",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "song-54a85573247c",
       "titles": {
         "canonical": "超最終鬼畜妹フランドール・S",
@@ -17711,6 +19562,65 @@
         "code": "25006",
         "name": "PRiSM"
       }
+    },
+    {
+      "id": "song-289c5bf2aefa",
+      "titles": {
+        "canonical": "運命線上のアリア",
+        "kana": [
+          "うんめいせんじょう の ありあ"
+        ],
+        "romaji": [
+          "unmeisenjou no aria"
+        ],
+        "english": [
+          "aria on the line of fate"
+        ],
+        "aliases": []
+      },
+      "artist": "森羅万象",
+      "genre": "東方Project",
+      "introducedIn": {
+        "code": "26509",
+        "name": "CiRCLE PLUS"
+      },
+      "jacketKey": "jackets/song-289c5bf2aefa-be4919d29e69.png",
+      "versions": [
+        {
+          "id": "song-289c5bf2aefa-dx",
+          "chartType": "DX",
+          "charts": [
+            {
+              "id": "song-289c5bf2aefa-dx-basic",
+              "difficulty": "BASIC",
+              "level": "4",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-289c5bf2aefa-dx-advanced",
+              "difficulty": "ADVANCED",
+              "level": "7+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-289c5bf2aefa-dx-expert",
+              "difficulty": "EXPERT",
+              "level": "10+",
+              "chartConstant": null,
+              "charter": null
+            },
+            {
+              "id": "song-289c5bf2aefa-dx-master",
+              "difficulty": "MASTER",
+              "level": "13+",
+              "chartConstant": null,
+              "charter": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "song-c3ab5ce385d0",
